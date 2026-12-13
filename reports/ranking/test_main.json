@@ -1,0 +1,16 @@
+{
+  "test_build_s": 62.37,
+  "source": "baseline",
+  "trees": 60,
+  "scored": 3102283,
+  "catalog_size": 18542604,
+  "rank_s": 1.88,
+  "answer.csv": {
+    "rows": 31038,
+    "short": 1,
+    "empty": 0,
+    "bytes": 4164479
+  },
+  "total_test_s": 66.7,
+  "peak_mib": 8696.9
+}

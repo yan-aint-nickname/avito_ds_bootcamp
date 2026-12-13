@@ -1,0 +1,16 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+__pycache__/
+reports/ranking/cache/
+reports/ensemble/cache/
+reports/ensemble/previous_*.csv
+reports/ensemble/answer.csv
+
+# Local dataset, intermediate predictions and packaged copy
+public_dataset/
+public_dataset.zip
+reports/baseline/
+i2i_solution.zip
+.ipynb_checkpoints/
+.DS_Store

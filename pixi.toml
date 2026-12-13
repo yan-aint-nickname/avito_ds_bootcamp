@@ -1,0 +1,16 @@
+[workspace]
+authors = ["Ян Кирш <ya.kirsh@mcplat.ru>"]
+channels = ["conda-forge"]
+name = "avito_ds_bootcamp"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.15.3,<3.16"
+pandas = ">=3.1.2,<4"
+jupyterlab = ">=4.6.7,<5"
+pyarrow = ">=26.0.1,<27"
+lightgbm = ">=4.5,<5"
+ruff = ">=0.17.7,<0.18"

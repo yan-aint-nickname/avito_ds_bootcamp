@@ -1,0 +1,15 @@
+{
+  "development_day": 2,
+  "train_days": [
+    4,
+    3
+  ],
+  "trees": 60,
+  "history_days": 24,
+  "blend": {
+    "method": "rrf",
+    "baseline": 1,
+    "hybrid": 1,
+    "history": 8
+  }
+}

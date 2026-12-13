@@ -1,0 +1,11 @@
+{
+  "day": 3,
+  "queries": 548792,
+  "positive": 6964,
+  "items": 4673432,
+  "labels": 11054,
+  "build_s": 67.83,
+  "baseline_s": 0.42,
+  "hybrid_s": 0.44,
+  "peak_mib": 8421.7
+}

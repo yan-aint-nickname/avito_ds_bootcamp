@@ -1,0 +1,11 @@
+{
+  "cutoff_us": -172800000000,
+  "items": 4663719,
+  "events": 26065601,
+  "queries": 591198,
+  "users": 213726,
+  "positive_queries": 7018,
+  "relevant": 10804,
+  "mode": "personal_i2i",
+  "seconds": 81.67
+}

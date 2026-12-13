@@ -1,0 +1,42 @@
+{
+  "test_build_s": 61.43,
+  "source": "baseline",
+  "trees": 60,
+  "test": {
+    "eligible_pairs": 1735652601,
+    "median": 15661.0,
+    "under_100": 47,
+    "under_10": 1,
+    "queries": 31038,
+    "no_neighbors": 8141,
+    "no_other_interests": 13635
+  },
+  "extra": {
+    "eligible_pairs": 30097950933,
+    "median": 15771.0,
+    "under_100": 838,
+    "under_10": 13,
+    "queries": 539098,
+    "no_neighbors": 141253,
+    "no_other_interests": 237938
+  },
+  "unique_candidates": 1700491,
+  "unique_top10": 1015627,
+  "scored": 53884414,
+  "catalog_size": 18542604,
+  "rank_s": 32.19,
+  "answer.csv": {
+    "rows": 31038,
+    "short": 1,
+    "empty": 0,
+    "bytes": 4164479
+  },
+  "answer_extra.csv": {
+    "rows": 539098,
+    "short": 13,
+    "empty": 1,
+    "bytes": 72324196
+  },
+  "total_test_s": 127.81,
+  "peak_mib": 8770.4
+}

@@ -1,0 +1,24 @@
+{
+  "cutoff_us": 0,
+  "items": 18542604,
+  "events": 24221177,
+  "groups_missing_or_extra": 0,
+  "time_mismatch": 0,
+  "anchor_mismatch": 6518,
+  "queries": 539098,
+  "users": 198659,
+  "answer.csv": {
+    "rows": 31038,
+    "short": 1,
+    "empty": 0,
+    "bytes": 4173382
+  },
+  "answer_extra.csv": {
+    "rows": 539098,
+    "short": 13,
+    "empty": 1,
+    "bytes": 72483453
+  },
+  "mode": "personal_i2i",
+  "seconds": 89.73
+}
